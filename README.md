@@ -16,6 +16,7 @@ Benten has no language-specific parts: everything is HTTPS and WebSockets with J
 - Python 3.8 or later, on any OS.
 - `pip install -r requirements.txt` (installs `websocket-client`).
 - A Benten developer account and an **API key**: sign up and create a key on the [developer dashboard](https://bententechnologies.com/developers.html).
+- Until your site is verified on the developer dashboard (**Site verification**), your account is in test mode: use your own phone number (the one on your developer account). Other numbers get `BSC4098`.
 - A phone with the Benten App installed and its phone number registered ([iOS](https://apps.apple.com/us/app/benten-app/id1508036928), [Android](https://play.google.com/store/apps/details?id=com.bententechnologies.maui.bentenapp)).
 
 ## Try it
